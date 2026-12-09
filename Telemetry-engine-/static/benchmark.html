@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Benchmark · Telemetry Analytics Engine</title>
+  <script>document.documentElement.dataset.theme = new URLSearchParams(location.search).get("theme") || localStorage.getItem("theme") || "dark";</script>
+  <link rel="preload" href="/static/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/css/dashboard.css">
+  <style>
+    .intro { color: var(--muted); line-height: 1.6; }
+    .actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+    .progress { color: var(--muted); font-size: 13px; }
+    .results td, .results th { padding: 9px 14px; }
+    .results td.better { color: var(--ok); font-weight: 650; }
+    .stage { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .stage .chart { height: 220px; }
+    .note { font-size: 12.5px; color: var(--muted); padding: 10px 16px 14px; }
+    @media (max-width: 900px) { .stage { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>
+        </div>
+        <div>
+          <h1>Performance Benchmark</h1>
+          <p>Raw data vs LTTB-downsampled data</p>
+        </div>
+      </div>
+      <div class="spacer"></div>
+      <nav class="nav"><a href="/">&larr; Back to dashboard</a></nav>
+    </div>
+  </header>
+
+  <main>
+    <p class="intro card" style="padding:16px 20px;margin:0">
+      For each time range, the four metric histories are loaded the same way the dashboard loads them,
+      first as raw data and then reduced with LTTB. The page measures the payload size, the response time
+      (median of 3 requests), the time to draw the four charts, and the frame rate while the charts are
+      panned for 3 seconds. Keep this tab visible while it runs; browsers slow down hidden tabs.
+    </p>
+    <div class="actions">
+      <button class="btn" id="run">Run benchmark</button>
+      <button class="btn ghost" id="copy" disabled>Copy as Markdown</button>
+      <button class="btn ghost" id="download" disabled>Download JSON</button>
+      <span class="progress" id="progress"></span>
+    </div>
+
+    <div class="card">
+      <div class="table-wrap" style="max-height:none">
+        <table class="results">
+          <thead>
+            <tr><th>Time range</th><th>Data</th><th>Points sent</th><th>Payload size</th>
+                <th>Response time</th><th>Render time</th><th>Chart FPS</th></tr>
+          </thead>
+          <tbody id="rows"><tr><td colspan="7" class="empty">Press “Run benchmark”.</td></tr></tbody>
+        </table>
+      </div>
+      <div class="note" id="env"></div>
+    </div>
+
+    <div class="stage" id="stage"></div>
+  </main>
+
+  <script src="/static/vendor/echarts.min.js"></script>
+  <script src="/static/js/benchmark.js"></script>
+</body>
+</html>

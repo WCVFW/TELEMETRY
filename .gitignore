@@ -1,0 +1,17 @@
+# Claude Code settings (not part of the project)
+.claude/
+
+# Local database and generated data
+data/
+*.duckdb
+*.duckdb.wal
+
+# Python caches and environments
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Office temporary files
+~$*

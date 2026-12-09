@@ -1,0 +1,59 @@
+{
+  "env": "Python 3.12.10 on Windows 11, 10 repeats per row (median), requests sent one after another to http://127.0.0.1:8000.",
+  "rows": [
+    {
+      "points": 956,
+      "stored": 956,
+      "bytes": 22059,
+      "response_ms": 81.06380001117941,
+      "server_ms": 30.975,
+      "range": "Last 5 minutes",
+      "mode": "Raw"
+    },
+    {
+      "points": 960,
+      "stored": 960,
+      "bytes": 22142,
+      "response_ms": 79.32435000839178,
+      "server_ms": 30.805,
+      "range": "Last 5 minutes",
+      "mode": "LTTB (500 / chart)"
+    },
+    {
+      "points": 14160,
+      "stored": 14160,
+      "bytes": 319320,
+      "response_ms": 132.00724999478552,
+      "server_ms": 50.685,
+      "range": "Last 1 hour",
+      "mode": "Raw"
+    },
+    {
+      "points": 2000,
+      "stored": 14160,
+      "bytes": 46632,
+      "response_ms": 117.41884998627938,
+      "server_ms": 53.364999999999995,
+      "range": "Last 1 hour",
+      "mode": "LTTB (500 / chart)"
+    },
+    {
+      "points": 345360,
+      "stored": 345360,
+      "bytes": 7760230,
+      "response_ms": 637.2748999710893,
+      "server_ms": 202.82,
+      "range": "Last 24 hours",
+      "mode": "Raw"
+    },
+    {
+      "points": 2000,
+      "stored": 345360,
+      "bytes": 59842,
+      "response_ms": 241.93330001435243,
+      "server_ms": 170.04500000000002,
+      "range": "Last 24 hours",
+      "mode": "LTTB (500 / chart)"
+    }
+  ]
+}
