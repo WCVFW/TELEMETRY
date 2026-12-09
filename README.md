@@ -11,6 +11,7 @@ Apache ECharts dashboard. Long history ranges are reduced on the server with LTT
 | [Telemetry-engine-/](Telemetry-engine-/) | Source code: FastAPI backend, simulator, dashboard, tests ([README](Telemetry-engine-/README.md)) |
 | [Telemetry_Analytics_Engine_Project_Explanation.pdf](Telemetry_Analytics_Engine_Project_Explanation.pdf) | Full project explanation document (PDF) |
 | [Telemetry_Analytics_Engine_Project_Explanation.docx](Telemetry_Analytics_Engine_Project_Explanation.docx) | Same document (Word) |
+| [Telemetry_Engine_Installation_and_Run_Guide.pdf](Telemetry_Engine_Installation_and_Run_Guide.pdf) | One-page installation and run guide (also as [.docx](Telemetry_Engine_Installation_and_Run_Guide.docx)) |
 
 ## Quick start
 
